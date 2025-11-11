@@ -1,0 +1,31 @@
+[0m03:11:08.579637 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc6bcb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d1afb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d1afc50>]}
+
+
+============================== 03:11:08.583213 | 23801aad-b67d-4e9a-9c30-084e2a24e89d ==============================
+[0m03:11:08.583213 [info ] [MainThread]: Running with dbt=1.10.13
+[0m03:11:08.583552 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'version_check': 'True', 'profiles_dir': '/Users/lsn-user/.dbt', 'debug': 'False', 'no_print': 'None', 'printer_width': '80', 'log_format': 'default', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'quiet': 'False', 'partial_parse': 'True', 'log_cache_events': 'False', 'write_json': 'True', 'target_path': 'None', 'invocation_command': 'dbt init', 'use_colors': 'True', 'cache_selected_only': 'False', 'empty': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m03:11:08.597423 [info ] [MainThread]: Creating dbt configuration folder at /Users/lsn-user/.dbt
+[0m03:11:32.049355 [debug] [MainThread]: Starter project path: /Users/lsn-user/Documents/elt/env/lib/python3.13/site-packages/dbt/include/starter_project
+[0m03:11:32.064217 [info ] [MainThread]: 
+Your new dbt project "elt_one" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m03:11:32.064905 [info ] [MainThread]: Setting up your profile.
+[0m03:17:49.606184 [info ] [MainThread]: Profile elt_one written to /Users/lsn-user/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m03:17:49.626942 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 401.09784, "process_in_blocks": "0", "process_kernel_time": 0.187227, "process_mem_max_rss": "107495424", "process_out_blocks": "0", "process_user_time": 0.748306}
+[0m03:17:49.628645 [debug] [MainThread]: Command `dbt init` succeeded at 03:17:49.628304 after 401.10 seconds
+[0m03:17:49.629942 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d25f5c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c28e210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d262360>]}
+[0m03:17:49.630698 [debug] [MainThread]: Flushing usage events
+[0m03:17:51.263805 [debug] [MainThread]: An error was encountered while trying to flush usage events
