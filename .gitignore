@@ -1,3 +1,4 @@
 env
 airbyte
 *.__pycache__
+.DS_Store
